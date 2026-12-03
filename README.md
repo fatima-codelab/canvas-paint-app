@@ -27,5 +27,5 @@
 
 1. ریپازیتوری را کلون کنید یا به صورت فایل ZIP دانلود کنید:
 ```bash
-   git clone https://github.com/your-username/canvas-paint-app.git
+   git clone https://github.com/fatima-codelab/canvas-paint-app.git
    
